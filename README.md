@@ -11,7 +11,7 @@ notebooks, case-level predictions, trained models, annotation workbooks,
 whitelists, or inventory records are included.
 
 ## Modules
-
+- `rule_based.py`: Rule-based primary and multi-label secondary intervention extraction, contextual review mechanisms, annotation agreement assessment, and reference-based evaluation, corresponding to Sections 3.2 and 4.3 and Appendix A of the manuscript.
 - `modules/categorization.py`: Ordered rule-based action categorization,
   primary/secondary/secondary-required labels, feature preprocessing and
   classification model definitions.
