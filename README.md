@@ -6,9 +6,7 @@ implementations for intervention categorization, prediction of numerical
 maintenance outcomes, maintenance-action recommendation, conditional
 circularity re-ranking, and aggregate evaluation.
 
-No original industrial data, synthetic datasets, runnable examples,
-notebooks, case-level predictions, trained models, annotation workbooks,
-whitelists, or inventory records are included.
+The public implementation retains the methodological structure and evaluation procedures described in the manuscript. Proprietary matching expressions, industrial maintenance records, and reference annotations are withheld due to confidentiality restrictions. Generalized matching patterns are provided to support methodological reproducibility.
 
 ## Modules
 - `rule_based.py`: Rule-based primary and multi-label secondary intervention extraction, contextual review mechanisms, annotation agreement assessment, and reference-based evaluation, corresponding to Sections 3.2 and 4.3 and Appendix A of the manuscript.
