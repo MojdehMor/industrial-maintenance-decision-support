@@ -19,7 +19,7 @@ The public implementation retains the methodological structure and evaluation pr
   SBERT case-based retrieval, internal text+metadata logistic regression,
   weighted fusion and action ranking.
 - `circularity.py`: Conditional relative-score-gap reranking.
-- `evaluation/cross_validation.py`: Aggregate classification and regression
+- `cross_validation.py`: Aggregate classification and regression
   cross-validation evaluation.
 
 
