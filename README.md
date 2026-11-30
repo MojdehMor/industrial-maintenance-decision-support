@@ -10,15 +10,15 @@ The public implementation retains the methodological structure and evaluation pr
 
 ## Modules
 - `rule_based.py`: Rule-based primary and multi-label secondary intervention extraction, contextual review mechanisms, annotation agreement assessment, and reference-based evaluation, corresponding to Sections 3.2 and 4.3 and Appendix A of the manuscript.
-- `modules/categorization.py`: Ordered rule-based action categorization,
+- `categorization.py`: Ordered rule-based action categorization,
   primary/secondary/secondary-required labels, feature preprocessing and
   classification model definitions.
-- `modules/regression.py`: Numerical outcome extraction, mixed-feature
+- `regression.py`: Numerical outcome extraction, mixed-feature
   preprocessing and regression model definitions for duration/cost tasks.
-- `modules/recommender.py`: Popularity scores, configurable content retrieval,
+- `recommender.py`: Popularity scores, configurable content retrieval,
   SBERT case-based retrieval, internal text+metadata logistic regression,
   weighted fusion and action ranking.
-- `modules/circularity.py`: Conditional relative-score-gap reranking.
+- `circularity.py`: Conditional relative-score-gap reranking.
 - `evaluation/cross_validation.py`: Aggregate classification and regression
   cross-validation evaluation.
 
