@@ -1,0 +1,17 @@
+﻿field,data_type,unit,description
+robot_model,string,,Generalised robot model identifier.
+age,number,years (demo convention),Robot age; blank if unavailable.
+business,string,,Industry or business context.
+maintenance_category,string,,Broad maintenance category
+incident_text,string,,Textual issue field used for retrieval in the recorded experiment
+severity,string,,Reported severity
+lead_time,number,days (demo convention),Observed implementation lead time; leave blank if unavailable
+action,string,,Documented historical maintenance action
+intervention_details,string,,Additional service information
+cost,number,EUR (demo convention),Observed intervention cost; leave blank if unavailable; use a consistent documented currency.
+configuration,string,,"Robot configuration, if available."
+affected_component,string,,Affected component; derived from text 
+activity,string,,"Robot task or application, if available."
+primary_class,string,,Standardised primary intervention class.
+secondary_class,string,,Standardised secondary intervention class.
+secondary_required,integer,0/1,Whether a secondary intervention is specified; blank if unknown.

@@ -1,0 +1,25 @@
+﻿robot_model,age,business,maintenance_broad_category,incident_text,severity,lead_time,action,intervention_details,cost,configuration,affected_component,issue_class,activity,primary_class,secondary_class,secondary_required
+DEMO-R1,,,Inspection,Unusual sound at an elbow joint,Medium,,Inspect joint,Illustrative functional check,,DEMO-6-axis,joint,mechanical,Spot welding,Inspection,Functional check,1
+DEMO-R1,5,Example automotive,Adjustment,Intermittent gripper alignment,Low,2.25,Adjust alignment,,525,DEMO-6-axis,gripper,positioning,Spot welding,Adjustment,None specified,0
+DEMO-R1,8,Example automotive,Replacement,Drive intermittently fails to energise,High,4,Replace drive,Illustrative functional check,950,DEMO-6-axis,drive,electrical,Spot welding,Replacement,Functional check,1
+DEMO-R1,11,Example electronics,Inspection,Rough joint movement during cycling,Medium,1.25,Inspect joint,,175,DEMO-6-axis,joint,mechanical,Assembly,Inspection,None specified,0
+DEMO-R1,3,Example electronics,Adjustment,Fixture approach is offset,Low,2,Adjust alignment,Illustrative functional check,,DEMO-6-axis,gripper,positioning,Assembly,Adjustment,Functional check,1
+DEMO-R1,,Example electronics,Replacement,Drive reports a persistent internal fault,High,3.75,Replace drive,,900,DEMO-6-axis,drive,electrical,Assembly,Replacement,None specified,0
+DEMO-R1,9,Example packaging,Inspection,Clicking noise under motion,Medium,,Inspect joint,Illustrative functional check,125,DEMO-6-axis,joint,mechanical,Material handling,Inspection,Functional check,1
+DEMO-R1,12,,Adjustment,Tool position drifts from reference,Low,2.75,Adjust alignment,,550,DEMO-6-axis,gripper,positioning,Material handling,Adjustment,None specified,0
+DEMO-R1,4,Example packaging,Replacement,Drive power stage does not respond,High,3.5,Replace drive,Illustrative functional check,,DEMO-6-axis,drive,electrical,Material handling,Replacement,Functional check,1
+DEMO-R1,7,Example automotive,Inspection,Joint movement feels uneven,Medium,0.75,Inspect joint,,200,DEMO-6-axis,joint,mechanical,Spot welding,Inspection,None specified,0
+DEMO-R1,,Example automotive,Adjustment,Gripper is offset after setup,Low,2.5,Adjust alignment,Illustrative functional check,500,DEMO-6-axis,gripper,positioning,Spot welding,Adjustment,Functional check,1
+DEMO-R1,2,Example automotive,Replacement,Drive repeatedly loses readiness,High,4.25,Replace drive,,925,DEMO-6-axis,drive,electrical,Spot welding,Replacement,None specified,0
+DEMO-R1,5,Example electronics,Inspection,Rattling during slow arm movement,Medium,,Inspect joint,Illustrative functional check,,DEMO-6-axis,joint,mechanical,Assembly,Inspection,Functional check,1
+DEMO-R1,8,Example electronics,Adjustment,Tool centre position is inconsistent,Low,2.25,Adjust alignment,,575,DEMO-6-axis,gripper,positioning,Assembly,Adjustment,None specified,0
+DEMO-R1,11,,Replacement,Drive fails its startup check,High,4,Replace drive,Illustrative functional check,1000,DEMO-6-axis,drive,electrical,Assembly,Replacement,Functional check,1
+DEMO-R1,,Example packaging,Inspection,Abnormal friction during joint rotation,Medium,1.25,Inspect joint,,100,DEMO-6-axis,joint,mechanical,Material handling,Inspection,None specified,0
+DEMO-R1,6,Example packaging,Adjustment,Fixture reference is displaced,Low,2,Adjust alignment,Illustrative functional check,,DEMO-6-axis,gripper,positioning,Material handling,Adjustment,Functional check,1
+DEMO-R1,9,Example packaging,Replacement,Drive remains unavailable after reset,High,3.75,Replace drive,,950,DEMO-6-axis,drive,electrical,Material handling,Replacement,None specified,0
+DEMO-R1,12,Example automotive,Inspection,Joint has audible knocking,Medium,,Inspect joint,Illustrative functional check,175,DEMO-6-axis,joint,mechanical,Spot welding,Inspection,Functional check,1
+DEMO-R1,4,Example automotive,Adjustment,Pick position requires correction,Low,2.75,Adjust alignment,,600,DEMO-6-axis,gripper,positioning,Spot welding,Adjustment,None specified,0
+DEMO-R1,,Example automotive,Replacement,Drive fault persists in standby,High,3.5,Replace drive,Illustrative functional check,,DEMO-6-axis,drive,electrical,Spot welding,Replacement,Functional check,1
+DEMO-R1,10,,,Joint inspection requested for noise,Medium,0.75,,,125,DEMO-6-axis,joint,mechanical,Assembly,,,
+DEMO-R1,2,Example electronics,,Position deviation reported without action,Low,2.5,,,550,DEMO-6-axis,gripper,positioning,Assembly,,,
+DEMO-R1,5,Example electronics,,Drive readiness problem awaiting review,High,4.25,,,975,DEMO-6-axis,drive,electrical,Assembly,,,
