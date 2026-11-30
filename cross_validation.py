@@ -12,8 +12,8 @@ from sklearn.metrics import (accuracy_score, f1_score, mean_absolute_error,
 from sklearn.model_selection import KFold, StratifiedKFold
 from sklearn.pipeline import Pipeline
 
-from modules.categorization import classification_preprocessor
-from modules.regression import regression_preprocessor
+from categorization import classification_preprocessor
+from regression import regression_preprocessor
 
 
 def classification_cv(
