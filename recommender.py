@@ -163,7 +163,7 @@ def make_internal_ml(seed: int = 42) -> Pipeline:
 
 def fuse_scores(
     blocks: Mapping[str, Sequence[float]],
-    weights: Mapping[str, float] = DEFAULT_WEIGHTS,
+    weights: Mapping[str, float],
 ) -> np.ndarray:
     if not weights or not all(k in blocks for k in weights):
         raise ValueError("Every weighted component must be present in blocks")
